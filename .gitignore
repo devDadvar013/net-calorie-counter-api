@@ -1,0 +1,15 @@
+# build output
+bin/
+obj/
+
+# secrets / local overrides
+appsettings.Development.json
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# logs
+*.log

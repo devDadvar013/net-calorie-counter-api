@@ -1,0 +1,22 @@
+# دایرکتوری‌های بیلد و خروجی
+**/bin/
+**/obj/
+
+# فایل‌های مخفی IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# لاگ‌ها
+*.log
+
+# کانفیگ محلی (حاوی secret)
+appsettings.Development.json
+
+# دایرکتوری Freebuff
+.freebuff/
+
+# خود Docker
+Dockerfile
+.dockerignore
